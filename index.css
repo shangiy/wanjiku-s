@@ -1,0 +1,19 @@
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.scroller {
+  /* The animation duration is calculated based on the number of items and desired speed. */
+  /* 4 items * 2 (for duplication) * 10s per item = 80s */
+  animation: scroll 80s linear infinite;
+}
+
+.scroller-container:hover .scroller {
+  animation-play-state: paused;
+}
