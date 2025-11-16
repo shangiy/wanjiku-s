@@ -147,47 +147,45 @@ const BlogSection: React.FC = () => {
 
   return (
     <section className="bg-white py-16 md:py-24 overflow-hidden">
-      <div className="max-w-7xl mx-auto">
-        <div className="bg-brand-dark-green text-brand-off-white md:w-11/12 lg:w-10/11 rounded-r-[3rem] p-8 md:p-16 relative scroller-container">
-          <h2 className="text-3xl font-serif font-light tracking-wider mb-8">FROM MY BLOG</h2>
-          
-          <div className="overflow-hidden" style={{ maskImage: 'linear-gradient(to right, transparent, black 10%, black 90%, transparent)' }}>
-             <div className="flex space-x-8 pb-8 scroller">
-              {scrollingPosts.map((post, index) => (
-                <div key={`${post.id}-${index}`} className="flex-shrink-0 w-80">
-                  <a href="#" className="group block h-full">
-                    <div className="h-full flex flex-col justify-between">
-                      <div className="relative transition-all duration-300 ease-in-out group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_-5px_rgba(192,132,252,0.4)]">
-                        {post.style === 'image_bg' ? (
-                          <div 
-                            className="relative h-96 w-full p-6 flex flex-col justify-start bg-cover bg-center overflow-hidden"
-                          >
-                             <div 
-                                className="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105"
-                                style={{backgroundImage: `url(${post.imageUrl})`}}
-                             ></div>
-                             <div className="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-30 transition-colors duration-300"></div>
-                             <div className="relative z-10 text-white">
-                               <h3 className="font-serif text-lg">{post.icon} {post.title}</h3>
-                               <p className="text-sm font-light mt-4">{post.description}</p>
-                             </div>
+      <div className="bg-brand-dark-green text-brand-off-white md:w-11/12 lg:w-10/11 rounded-r-[3rem] p-8 md:p-16 relative scroller-container">
+        <h2 className="text-3xl font-serif font-light tracking-wider mb-8">FROM MY BLOG</h2>
+        
+        <div className="overflow-hidden" style={{ maskImage: 'linear-gradient(to right, transparent, black 10%, black 90%, transparent)' }}>
+           <div className="flex space-x-8 pb-8 scroller">
+            {scrollingPosts.map((post, index) => (
+              <div key={`${post.id}-${index}`} className="flex-shrink-0 w-80">
+                <a href="#" className="group block h-full">
+                  <div className="h-full flex flex-col justify-between">
+                    <div className="relative transition-all duration-300 ease-in-out group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_-5px_rgba(192,132,252,0.4)]">
+                      {post.style === 'image_bg' ? (
+                        <div 
+                          className="relative h-96 w-full p-6 flex flex-col justify-start bg-cover bg-center overflow-hidden"
+                        >
+                           <div 
+                              className="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-105"
+                              style={{backgroundImage: `url(${post.imageUrl})`}}
+                           ></div>
+                           <div className="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-30 transition-colors duration-300"></div>
+                           <div className="relative z-10 text-white">
+                             <h3 className="font-serif text-lg">{post.icon} {post.title}</h3>
+                             <p className="text-sm font-light mt-4">{post.description}</p>
+                           </div>
+                        </div>
+                      ) : (
+                        <div className={`h-96 w-full ${post.bgColor} p-6 flex flex-col justify-start text-brand-dark-green`}>
+                          <div className="overflow-hidden h-48 mb-4">
+                              <img src={post.imageUrl} alt={post.title} className="w-full h-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" />
                           </div>
-                        ) : (
-                          <div className={`h-96 w-full ${post.bgColor} p-6 flex flex-col justify-start text-brand-dark-green`}>
-                            <div className="overflow-hidden h-48 mb-4">
-                                <img src={post.imageUrl} alt={post.title} className="w-full h-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" />
-                            </div>
-                            <h3 className="font-serif text-lg">{post.icon} {post.title}</h3>
-                            <p className="text-sm font-light mt-2 text-gray-600">{post.description}</p>
-                          </div>
-                        )}
-                      </div>
-                      <div className="mt-6 text-brand-off-white font-light tracking-wider group-hover:text-brand-light-green transition-colors">Read</div>
+                          <h3 className="font-serif text-lg">{post.icon} {post.title}</h3>
+                          <p className="text-sm font-light mt-2 text-gray-600">{post.description}</p>
+                        </div>
+                      )}
                     </div>
-                  </a>
-                </div>
-              ))}
-            </div>
+                    <div className="mt-6 text-brand-off-white font-light tracking-wider group-hover:text-brand-light-green transition-colors">Read</div>
+                  </div>
+                </a>
+              </div>
+            ))}
           </div>
         </div>
       </div>
@@ -217,51 +215,49 @@ const ArtCurationSection: React.FC = () => {
 
   return (
     <section className="bg-white py-16 md:py-24">
-      <div className="max-w-7xl mx-auto">
-        <div className="bg-brand-dark-green text-brand-off-white md:w-11/12 ml-auto rounded-l-[3rem] p-8 md:p-16 relative">
-          <h2 className="text-3xl font-serif font-light tracking-wider mb-12 text-right">
-            MY ART CURATION
-          </h2>
+      <div className="bg-brand-dark-green text-brand-off-white md:w-11/12 ml-auto rounded-l-[3rem] p-8 md:p-16 relative">
+        <h2 className="text-3xl font-serif font-light tracking-wider mb-12 text-right">
+          MY ART CURATION
+        </h2>
 
-          <div className="overflow-hidden">
-            <div
-              className="flex transition-transform duration-700 ease-in-out items-center"
-              style={{ transform: `translateX(calc(30% - ${currentIndex * 45}%))` }}
-            >
-              {artPieces.map((art, index) => (
-                <div key={art.id} className="flex-shrink-0 w-[40%] mx-[2.5%] transition-transform duration-500">
-                  <div
-                    className="flex flex-col items-center transition-transform duration-500"
-                    style={{ transform: `scale(${currentIndex === index ? 1 : 0.9})`}}
-                  >
-                    <img
-                      src={art.imageUrl}
-                      alt={art.title}
-                      className="w-full h-[450px] object-cover shadow-lg"
-                    />
-                    <a href="#" className="mt-6 text-center w-full font-light tracking-wider hover:text-brand-light-green transition-colors">
-                      View
-                    </a>
-                  </div>
+        <div className="overflow-hidden">
+          <div
+            className="flex transition-transform duration-700 ease-in-out items-center"
+            style={{ transform: `translateX(calc(30% - ${currentIndex * 45}%))` }}
+          >
+            {artPieces.map((art, index) => (
+              <div key={art.id} className="flex-shrink-0 w-[40%] mx-[2.5%] transition-transform duration-500">
+                <div
+                  className="flex flex-col items-center transition-transform duration-500"
+                  style={{ transform: `scale(${currentIndex === index ? 1 : 0.9})`}}
+                >
+                  <img
+                    src={art.imageUrl}
+                    alt={art.title}
+                    className="w-full h-[450px] object-cover shadow-lg"
+                  />
+                  <a href="#" className="mt-6 text-center w-full font-light tracking-wider hover:text-brand-light-green transition-colors">
+                    View
+                  </a>
                 </div>
-              ))}
-            </div>
-          </div>
-          
-          <div className="flex justify-center items-center space-x-4 mt-10">
-            {artPieces.map((_, index) => (
-              <button
-                key={index}
-                onClick={() => setCurrentIndex(index)}
-                className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ease-in-out ${
-                  currentIndex === index
-                    ? 'bg-white scale-110'
-                    : 'bg-brand-medium-green hover:bg-opacity-80'
-                }`}
-                aria-label={`Go to art piece ${index + 1}`}
-              />
+              </div>
             ))}
           </div>
+        </div>
+        
+        <div className="flex justify-center items-center space-x-4 mt-10">
+          {artPieces.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => setCurrentIndex(index)}
+              className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ease-in-out ${
+                currentIndex === index
+                  ? 'bg-white scale-110'
+                  : 'bg-brand-medium-green hover:bg-opacity-80'
+              }`}
+              aria-label={`Go to art piece ${index + 1}`}
+            />
+          ))}
         </div>
       </div>
     </section>
