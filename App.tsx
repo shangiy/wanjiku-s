@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect, useRef } from 'react';
 
 const HamburgerIcon: React.FC<{ className?: string }> = ({ className }) => (
@@ -76,7 +75,7 @@ const AboutSection: React.FC = () => {
             <span className="text-brand-medium-green">This Is </span>
             <span className="text-brand-dark-green font-normal tracking-wide">WANJIKU</span>
           </h2>
-          <div className="space-y-6 text-gray-600 leading-relaxed font-light">
+          <div className="space-y-7 text-gray-600 leading-relaxed font-light">
             <p>
               Wanjiku is more than a writer—she's a storyteller of the unseen. Through her words, she paints vivid landscapes of nature's beauty, channels the quiet strength of universal energy, and captures the soulful rhythms that connect us all. Her writing is a gentle invitation to pause, breathe, and rediscover the magic woven into everyday life.
             </p>
@@ -94,9 +93,9 @@ const AboutSection: React.FC = () => {
         {/* Image */}
         <div>
             <img 
-              src="https://images.unsplash.com/photo-1599330283474-706d819e697c?q=80&w=1974&auto=format&fit=crop"
+              src="/wanjiku.png"
               alt="A smiling Wanjiku sitting on the grass under a tree, with a journal"
-              className="w-full h-auto object-cover"
+              className="w-full h-full object-cover"
             />
         </div>
       </div>
@@ -194,9 +193,9 @@ const BlogSection: React.FC = () => {
 };
 
 const artPieces = [
-  { id: 1, title: 'Abstract Strokes', imageUrl: 'https://images.unsplash.com/photo-1531839154363-d3116867054f?q=80&w=1974&auto=format&fit=crop' },
-  { id: 2, title: 'Renaissance Heavens', imageUrl: 'https://images.unsplash.com/photo-1615887252009-527878d655f3?q=80&w=1964&auto=format&fit=crop' },
-  { id: 3, title: 'Modern Gallery', imageUrl: 'https://images.unsplash.com/photo-1581017446333-f7a95079a0bf?q=80&w=2072&auto=format&fit=crop' },
+  { id: 1, title: 'Abstract Strokes', imageUrl: '/curator1.png' },
+  { id: 2, title: 'Renaissance Heavens', imageUrl: '/curator2.png' },
+  { id: 3, title: 'Modern Gallery', imageUrl: '/curator3.png' },
   { id: 4, title: 'Sculpted Forms', imageUrl: 'https://images.unsplash.com/photo-1617793549280-7b3b45155c2d?q=80&w=1974&auto=format&fit=crop' },
   { id: 5, title: 'Impressionist Light', imageUrl: 'https://images.unsplash.com/photo-1549887552-cb1072695284?q=80&w=2070&auto=format&fit=crop' },
   { id: 6, title: 'Digital Creation', imageUrl: 'https://images.unsplash.com/photo-1621155346337-1d19476ba7d6?q=80&w=2070&auto=format&fit=crop' },
@@ -437,7 +436,7 @@ function App() {
               <NavLinks />
             </header>
 
-            <div className="flex-grow flex flex-col justify-center">
+            <div className="flex-grow flex flex-col justify-center md:pt-64">
               <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl text-brand-off-white leading-snug font-light">
                 Hi, My name is Wanjiku. <br />
                 I am a{' '}
@@ -479,7 +478,7 @@ function App() {
               </button>
             </div>
             <img 
-              src="https://images.unsplash.com/photo-1506880018603-c03b14a2ae03?q=80&w=1974&auto=format&fit=crop" 
+              src="/landingpage.png" 
               alt="An open book with a small flower resting on its pages, set against a serene lake backdrop"
               className="w-full h-full object-cover"
             />
